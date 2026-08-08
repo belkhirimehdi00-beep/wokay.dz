@@ -1,0 +1,174 @@
+
+      body{
+         font-family: "Roboto", sans-serif;
+          margin: 0%; background-image: url('blak-wood.jpg');
+          color: #ffffff;background-repeat:repeat ;
+          direction: rtl;
+      }
+     .header{background-color: #FF320A;
+   border:4px #FF320A solid;
+display: flex;
+justify-content: space-between;
+align-items:center ;
+
+}
+.header-link a{
+   color: white;
+   padding: 5px 15px;
+   text-decoration: none;
+   border-radius: 15px;
+}
+.header-link a:hover{
+   color: black;
+   background-color:#FF512E ;
+
+}
+.header-link button{
+   color:white;
+   background-color: rgba(119, 3, 251, 0.989);
+   border: none;
+   border-radius: 15px;
+}
+     .header-link button:hover{
+   background-color: hsla(115, 100%, 47%, 0.98);
+     }
+ .landing-page {
+    display: flex;
+    justify-content: center; /* توسيط الصورة أفقيًا */
+    align-items: center;     /* توسيط الصورة عموديًا (إذا كان للحاوية ارتفاع) */
+}
+.down{
+   background-color: #FF320A;
+   border:4px #FF320A solid;
+display: flex;
+justify-content: space-between;
+align-items:center ;
+}
+/* تنسيق العنصر بالكامل */
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  text-decoration: none;
+  font-family: sans-serif;
+}
+
+/* الدائرة السوداء حول الأيقونة */
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  background-color: #000000; /* خلفية سوداء */
+  border-radius: 50%; /* جعلها دائري بالكامل */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* تنسيق أيقونة إنستغرام */
+.icon-circle i {
+  color: #ffffff;
+  font-size: 16px;
+}
+
+/* تنسيق النص/الرابط */
+.info-item a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.info-item a:hover {
+  text-decoration: underline;
+}
+/* الحاوية الرئيسية */
+.working-hours-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* محاذاة لليمين أو اليسار حسب اتجاه الصفحة */
+  gap: 15px;
+  background-color: #f2540d; /* اللون البرتقالي للخلفية */
+  padding: 10px;
+}
+
+/* قسم أوقات العمل */
+.hours-box {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #ffffff;
+}
+
+/* الأيقونة الدائرية (الساعة) */
+.clock-icon {
+  width: 32px;
+  height: 32px;
+  border: 2px solid #000000; /* إطار أسود حول الساعة */
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #000000; /* لون ذراع الأيقونة */
+  font-size: 16px;
+}
+
+/* النصوص الخاصة بالوقت */
+.hours-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.hours-text span {
+  font-size: 15px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+}
+
+/* الحاوية الخاصة بعنصر الهاتف */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  direction: ltr; /* لضمان ظهور الأرقام ورمز الدولة بشكل صحيح من اليسار لليمين */
+}
+
+/* الدائرة السوداء حول الأيقونة */
+.icon-circle {
+  width: 32px;
+  height: 32px;
+  background-color: #000000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0; /* يمنع انكماش الدائرة */
+}
+
+.icon-circle i {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+/* عمود الأرقام */
+.phone-numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+/* تنسيق أرقام الهواتف كروابط قابلة للاتصال */
+.phone-numbers a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: sans-serif;
+  transition: opacity 0.2s;
+}
+
+.phone-numbers a:hover {
+  opacity: 0.8;
+}
